@@ -22,6 +22,12 @@ bld/
 [Oo]bj/
 [Ll]og/
 [Ll]ogs/
+*.exe
+*.dll
+*.so
+*.dylib
+*.wasm
+*.bin
 
 # .NET Core
 project.lock.json
@@ -52,3 +58,8 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+vendor/
+*.log
+*~
+.#*
